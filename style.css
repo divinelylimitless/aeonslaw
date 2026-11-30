@@ -1527,3 +1527,38 @@ p { margin-bottom: 18px; }
     font-size: 1.2rem;
   }
 }
+
+/* MOBILE MEDIA COVERAGE STRIP */
+
+@media (max-width: 700px) {
+
+  .press-strip {
+    padding: 30px 15px;
+  }
+
+  .press-strip p {
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    margin-bottom: 25px;
+  }
+
+  .press-names {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+    align-items: center;
+    justify-items: center;
+  }
+
+  .press-names a {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .press-names a:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+}
