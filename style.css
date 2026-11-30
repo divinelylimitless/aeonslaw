@@ -1474,3 +1474,56 @@ p { margin-bottom: 18px; }
 .equity-home-image:hover {
   opacity: 0.9;
 }
+
+
+
+/* MEDIA COVERAGE STRIP */
+
+.press-strip {
+  background: #faf6f0;
+  border-bottom: 1px solid #ded4c8;
+  padding: 35px 0;
+  text-align: center;
+}
+
+.press-strip p {
+  color: #681e35;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  margin-bottom: 24px;
+}
+
+.press-names {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px 45px;
+}
+
+.press-names a {
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 2vw, 1.9rem);
+  font-weight: 600;
+  color: #171717;
+  transition: color 0.25s ease;
+}
+
+.press-names a:hover {
+  color: #681e35;
+}
+
+@media (max-width: 700px) {
+  .press-strip {
+    padding: 25px 0;
+  }
+
+  .press-names {
+    gap: 15px 25px;
+  }
+
+  .press-names a {
+    font-size: 1.2rem;
+  }
+}
